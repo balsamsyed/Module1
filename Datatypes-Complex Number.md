@@ -22,6 +22,9 @@ c = complex(a, b)
 print("Complex number:", c)
 print("Real part:", c.real)
 print("Imaginary part:", c.imag)
+
+
+
 ```
 
 
@@ -29,12 +32,11 @@ print("Imaginary part:", c.imag)
 
 ## Output
 ```
-Enter first integer: 4
-Enter second integer: 6
-Complex number: (4+6j)
-Real part: 4.0
-Imaginary part: 6.0
-
+Enter first integer: 5
+Enter second integer: 3
+Complex number: (5+3j)
+Real part: 5.0
+Imaginary part: 3.0
 ```
 
 ## Result
