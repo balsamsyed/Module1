@@ -14,8 +14,8 @@ To write a Python program that reads two integers, creates a complex number usin
 ## 💻 Program
 ```
 
-a = int(input("Enter real part: "))
-b = int(input("Enter imaginary part: "))
+a = int(input("Enter first integer: "))
+b = int(input("Enter second integer: "))
 
 c = complex(a, b)
 
@@ -24,13 +24,17 @@ print("Real part:", c.real)
 print("Imaginary part:", c.imag)
 ```
 
+
+
+
 ## Output
 ```
-Enter real part: 5
-Enter imaginary part: 3
-Complex number: (5+3j)
-Real part: 5.0
-Imaginary part: 3.0
+Enter first integer: 4
+Enter second integer: 6
+Complex number: (4+6j)
+Real part: 4.0
+Imaginary part: 6.0
+
 ```
 
 ## Result
